@@ -1,0 +1,110 @@
+(venv_cirq) deywe@pop-os:~/QLZ_SDKS/Cirq/toro$ python3 sphy_cirq_quantum_tunnel_player1.py 
+⚡ Lendo telemetria Quântica: telemetria_v22_cirq_tunnel.parquet...
+✅ Arquivo Carregado! Frames: 1200 | Qubits/Modos: 1200
+🧊 Compilando matriz de renderização 3D...
+🚀 Pronto para inicializar o py5 Engine.
+X11Util.Display: Shutdown (JVM shutdown: true, open (no close attempt): 2/2, reusable (open, marked uncloseable): 0, pending (open in creation order): 2)
+X11Util: Open X11 Display Connections: 2
+X11Util: Open[0]: NamedX11Display[:1, 0x5e00b5704ba0, refCount 1, unCloseable false]
+X11Util: Open[1]: NamedX11Display[:1, 0x79cd70001100, refCount 1, unCloseable false]
+(venv_cirq) deywe@pop-os:~/QLZ_SDKS/Cirq/toro$ python3 sphy_cirq_quantum_tunnel_v1.py 
+✅ pyarrow 23.0.1 detected.
+⚛️  Cirq Detected: Activating DIAMOND + TUNNELING Qubit Oracle...
+✅ External Symbiotic Motors Loaded.
+
+⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ 
+      ✨ HARPIA V22 - AKASHIC DIAMOND [QUANTUM TUNNELING]
+      [ CIRQ | VR SPHY | C7+C8 | WKB TUNNELING | GLITCH TOROIDAL ]
+⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ ⚛️ 
+🔢 Qubits (qbt): 120
+🎞️  Frames: 120000
+
+🌀 Quantum Tunneling Config (Enter = default):
+   Effective mass m [1.0]: 1.0
+   Effective hbar [0.1]  (lower = more tunneling): 0.1
+   Barrier scale [1.0]  (lower = weaker barriers): 1.0
+   Min T_wkb to count as tunneled [0.01]: 0.01
+
+⚡ Toroidal Glitch Config (Enter = default):
+   [95 = top 5% frames | 99 = top 1% | 100 = no glitch]
+   Residual percentile [95]: 95
+   Tremor amplitude [0.8]: 0.8
+   Burst amplitude [2.5]: 2.5
+   Recovery tau [8.0]: 8.0
+
+📐 Cirq Circuit:
+0: ───Rz(0)───Ry(0.955π)───Rz(0)───Rx(0)───Rz(0.016π)───H───M('m')───
+
+⚙️  Akashic Engine V22 — TUNNELING + C8 + GLITCH p95 (Q=120)...
+   🔬 Cirq Circuit (squeezing r=1.5)...
+   💥 Noise RMS (input): 0.1445 | Bursts: 431,158
+   ⚔️  VR SPHY — motor_reversao_fase_2_0...
+   ⚔️  α=0.9355 | Gain=0.9948 | Sup=99.5% | post-VR=0.012834 | R=0.963x
+   🌀 Quantum Tunneling Engine (m=1.0, hbar=0.1, scale=1.0)...
+   🌀 Tunneled points  : 14,400,000 (100.0% of all)
+   🌀 Classical (E>=V0): 8.1%
+   🌀 Mean T_wkb        : 0.874572
+   🌀 Mean kappa        : 2.2362
+   🌀 Mean boost        : 0.638868
+   🛡️  DIAMOND Coherence — 8 layers [C7 VR + C8 Tunneling, only rises]...
+   🛡️  Coherence post-C8: mean=1.00000000 | min=0.99999884
+   ⚡ Glitch p95: threshold=0.022262 | ~5% active frames
+   ⚡ Glitch: 6,000 activated | 10,436 with tremor (8.7%)
+⚡ Core V22: 12.3606s
+
+======================================================================
+✅ HARPIA V22 — QUANTUM TUNNELING + GLITCH TOROIDAL
+💎 MEAN Fidelity      : 99.999999989326%
+📊 MIN/MEDIAN/MAX     : 99.99988413% / 100.00000000% / 100.00000000%
+📊 Percentile 99      : 100.000000000000%
+📉 Std Deviation      : 0.000000006937
+🎯 Delta to 100%      : 0.00000001%
+
+⚔️  VR SPHY:
+   alpha_tuning       : 0.9355
+   VR Gain (mean)     : 0.9948  (-> 1.0 = full dominance)
+   Suppression        : 99.5%
+   Noise input RMS    : 0.144499
+   Noise post-VR RMS  : 0.012834  (91.1% reduction)
+   Bursts absorbed    : 431,158
+
+🌀 QUANTUM TUNNELING (WKB model):
+   Effective mass m   : 1.000
+   Effective hbar     : 0.100
+   Barrier scale      : 1.000
+   Classical (E>=V0)  : 8.1%   <- went over barrier
+   Tunneled points    : 14,400,000   <- passed through barrier
+   Mean T_wkb         : 0.874572  [0=blocked 1=full tunnel]
+   Mean kappa (decay) : 2.2362  [higher=harder barrier]
+   Tunnel boost mean  : 0.638868  [coherence lift via C8]
+   Parquet cols       : q{i}_tp | q{i}_tx/ty/tz (phase-slip coords)
+   Frame metrics      : Tunnel_Prob_mean/max, Tunnel_Count, Tunnel_Current,
+                        Barrier_Height_mean/max, Energy_ratio_mean,
+                        Kappa_mean, PhaseSlip_mean, Tunnel_Boost_mean
+
+⚡ TOROIDAL GLITCH (p95):
+   Threshold          : 0.022262
+   Activated frames   : 6,000 (5.0%)
+   Tremor frames      : 10,436 (8.7%)
+   -> q_gx/gy/gz = torus shaking | q_tx/ty/tz = tunneled torus!
+======================================================================
+
+💾 Saving Parquet: 120,000 x 1,339 -> telemetria_v22_cirq_tunnel.parquet
+✅ 1165.69 MB | snappy | float64 | integrity OK
+   Tunneling cols   : q{i}_tp | q{i}_tx/ty/tz (phase-slip coords)
+   Frame metrics    : Tunnel_Prob_mean/max, Tunnel_Count, Tunnel_Current,
+                      Barrier_Height_mean/max, Energy_ratio_mean,
+                      Kappa_mean, PhaseSlip_mean, Tunnel_Boost_mean
+
+📂 Dataset: telemetria_v22_cirq_tunnel.parquet
+
+======================================================================
+⏳ CRONÔMETRO GERAL DE EXECUÇÃO
+   Tempo Total Simulado : 00h 00m 44.5126s
+======================================================================
+
+⚛️  HARPIA V22 — QUANTUM TUNNELING — Done!
+
+🏆🏆🏆 DOMINANCE ACHIEVED! 99.99%+ WITH QUANTUM TUNNELING! 🏆🏆🏆
+     C7 VR + C8 Tunneling + PHI³ = GRAIL CONQUERED!
+     WKB active — qubits tunneling through noise barriers!
